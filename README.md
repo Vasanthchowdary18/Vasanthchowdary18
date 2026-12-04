@@ -9,8 +9,8 @@
   <img src="https://komarev.com/ghpvc/?username=Vasanthchowdary18&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="profile views" />
 </p>
 
-## 🚀 About Me
-- 💼 **AI Engineer Developer Intern @ EVOKE Marketplace (Evoke CMO)**, Feb – Aug 2026 (remote, US): backend services and LLM agent workflows for an AI marketing platform that generates multi-channel campaigns
+  About Me
+- *AI Engineer Developer Intern @ EVOKE Marketplace (Evoke CMO)**, Feb – Aug 2026 (remote, US): backend services and LLM agent workflows for an AI marketing platform that generates multi-channel campaigns
 - 🤖 I build **LLM agent workflows** with structured JSON outputs, schema validation and retries, plus **RAG pipelines** over vector embeddings
 - ⚙️ Backend in **Node.js / Express** and **Python (FastAPI, Flask)**: REST APIs, JWT auth, async jobs and third-party integrations
 - 🎓 B.Tech in **Artificial Intelligence & Data Science**, Pace Institute of Technology and Sciences (2022–2026, CGPA 8.2)
@@ -23,7 +23,7 @@
 | **[Evoke CMO](https://github.com/Vasanthchowdary18/Evoke-Cmo-frontend)** | AI marketing platform: brand brief in, campaign strategy, ad copy and channel assets out | Node.js · Python · React · LLM APIs |
 | **[Driver Drowsiness Detection](https://github.com/Vasanthchowdary18/Driver-Drowsiness-Detection-system)** | Real-time fatigue detection using Eye Aspect Ratio, yawn detection and a CNN, with alerts logged to MySQL over a REST API | Python · OpenCV · Dlib · MySQL |
 
-## 💻 Tech Stack
+##  Tech Stack
 **Backend**
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
 

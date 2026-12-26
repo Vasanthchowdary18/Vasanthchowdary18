@@ -9,14 +9,27 @@
   <img src="https://komarev.com/ghpvc/?username=Vasanthchowdary18&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="profile views" />
 </p>
 
-  About Me
-- *AI Engineer Developer Intern @ EVOKE Marketplace (Evoke CMO)**, Feb – Aug 2026 (remote, US): backend services and LLM agent workflows for an AI marketing platform that generates multi-channel campaigns
+## What I build
+
+I build backend systems that help people check an AI's work. My latest project lets a bid reviewer trace a generated report back to the tender pages that support it.
+
+## Featured project · RFPilot
+
+[![RFPilot tender upload workspace](https://raw.githubusercontent.com/Vasanthchowdary18/RFPilot/main/docs/rfpilot-walkthrough-preview.jpg)](https://rfpilot-livid.vercel.app/)
+
+Presales teams use RFPilot to search tender PDFs, check requirements, and approve a draft bid analysis. I combined keyword and vector search in MongoDB Atlas, queued document processing with Redis and ARQ, and used LangGraph to assemble the report. The React and TypeScript frontend runs on Vercel, and the FastAPI backend runs on Render.
+
+[Try RFPilot](https://rfpilot-livid.vercel.app/) · [Explore the code](https://github.com/Vasanthchowdary18/RFPilot) · [Visit my portfolio](https://vasanth-portfolio-inky.vercel.app/)
+
+## Background
+
+- **AI Engineer Developer Intern @ EVOKE Marketplace (Evoke CMO)**, Feb – Aug 2026 (remote, US): backend services and LLM agent workflows for an AI marketing platform that generates multi-channel campaigns
 - 🤖 I build **LLM agent workflows** with structured JSON outputs, schema validation and retries, plus **RAG pipelines** over vector embeddings
 - ⚙️ Backend in **Node.js / Express** and **Python (FastAPI, Flask)**: REST APIs, JWT auth, async jobs and third-party integrations
 - 🎓 B.Tech in **Artificial Intelligence & Data Science**, Pace Institute of Technology and Sciences (2022–2026, CGPA 8.2)
 - 🏆 Second Prize in a college coding competition · 50+ DSA problems solved on LeetCode
 
-## 🛠️ Projects
+## More projects
 | Project | What it does | Stack |
 |---|---|---|
 | **AI-Powered Document Assistant** | Production-style RAG app that answers questions over uploaded documents. Express API with JWT and rate limiting, a FastAPI inference service, Dockerized | Node.js · FastAPI · React · MongoDB · Docker |
